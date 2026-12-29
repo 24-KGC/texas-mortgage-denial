@@ -1,0 +1,62 @@
+{
+  "target": "denied",
+  "numeric": [
+    "loan_amount",
+    "income",
+    "loan_to_value_ratio",
+    "property_value",
+    "loan_term",
+    "loan_to_income",
+    "tract_population",
+    "ffiec_msa_md_median_family_income",
+    "tract_to_msa_income_percentage",
+    "tract_owner_occupied_units",
+    "tract_one_to_four_family_homes",
+    "tract_median_age_of_housing_units"
+  ],
+  "categorical": [
+    "loan_type",
+    "loan_purpose",
+    "lien_status",
+    "occupancy_type",
+    "construction_method",
+    "total_units",
+    "conforming_loan_limit",
+    "reverse_mortgage",
+    "open_end_line_of_credit",
+    "business_or_commercial_purpose",
+    "negative_amortization",
+    "interest_only_payment",
+    "balloon_payment",
+    "other_nonamortizing_features",
+    "manufactured_home_secured_property_type",
+    "manufactured_home_land_property_interest",
+    "submission_of_application",
+    "aus_1",
+    "applicant_credit_score_type",
+    "co_applicant_credit_score_type",
+    "dti_band",
+    "county_code",
+    "msa_md"
+  ],
+  "flags": [
+    "exempt_reporter",
+    "has_co_applicant",
+    "income_missing",
+    "ltv_missing",
+    "property_value_missing",
+    "loan_term_missing",
+    "tract_missing"
+  ],
+  "protected": [
+    "derived_race",
+    "derived_ethnicity",
+    "derived_sex",
+    "applicant_age",
+    "applicant_age_above_62",
+    "tract_minority_population_percent"
+  ],
+  "optional": [
+    "lender_id"
+  ]
+}

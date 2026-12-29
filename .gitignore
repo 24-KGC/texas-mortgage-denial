@@ -1,0 +1,17 @@
+# Raw data: too large for GitHub, fetched by download_data.py
+data/raw/*
+!data/raw/.gitkeep
+
+# Extra cleaned data for the side experiments, rebuilt by notebooks 02b and 02c
+data/processed_with_2021/
+data/processed_2022_2025/
+
+# 519 MB, over GitHub's 100 MB limit. Rebuilt by notebook 04
+models/random_forest.joblib
+
+# Local files
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+catboost_info/
+results_quick/

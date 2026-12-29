@@ -1,0 +1,6 @@
+model,settings tried,best PR-AUC,worst PR-AUC,best settings,minutes
+Logistic regression,4,0.7824232720851753,0.7817289677696136,{'C': 10},0.6311365842819214
+Naive Bayes,9,0.6629748057038097,0.6517817882482675,"{'alpha': 0.1, 'n_bins': 20}",0.2323070247968038
+Decision tree,20,0.816071867967367,0.7801112551627088,"{'criterion': 'entropy', 'max_depth': 16, 'max_features': 0.7, 'min_samples_leaf': 74}",0.5729142387708028
+XGBoost,20,0.8596596595377518,0.8422107608402838,"{'colsample_bytree': 0.64607, 'learning_rate': 0.04649, 'max_depth': 11, 'min_child_weight': 47, 'n_estimators': 862, 'reg_lambda': 0.75868, 'subsample': 0.99329}",6.211951994895935
+Neural network (MLP),8,0.8395167085363049,0.8244735029220043,"{'alpha': 1e-05, 'hidden_layer_sizes': (256, 128), 'learning_rate_init': 0.00126}",2.6970080216725667
